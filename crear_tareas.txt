@@ -1,0 +1,17 @@
+/* ------------------------------------- */
+/*              APERTURA                 */
+/* ------------------------------------- */
+
+Ejecutar en cmd como administrador:
+
+schtasks /create /tn "MOA_Apertura_Mosaic" /tr "python C:\MOA_Automation\scripts_python\moa_control.py" /sc daily /st 00:30 /d MON,TUE,WED,THU,FRI /rl HIGHEST
+
+
+
+/* -------------------------------- */
+/*              CIERRE              */
+/* -------------------------------- */
+
+Ejecutar en cmd como administrador:
+
+schtasks /create /tn "MOA_Cierre_Mosaic" /tr "python C:\MOA_Automation\scripts_python\moa_control.py" /sc daily /st 23:30 /d MON,TUE,WED,THU,FRI /rl HIGHEST

@@ -1,0 +1,17 @@
+/* ------------------------------------- */
+/*              APERTURA                 */
+/* ------------------------------------- */
+
+Ejecutar en cmd como administrador:
+
+schtasks /run /tn "MOA_Apertura_Mosaic"
+
+
+
+/* -------------------------------- */
+/*              CIERRE              */
+/* -------------------------------- */
+
+Ejecutar en cmd como administrador:
+
+schtasks /run /tn "MOA_Cierre_Mosaic"
